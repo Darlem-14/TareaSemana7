@@ -2,7 +2,7 @@
 
 ## Datos del estudiante
 
-Nombre completo: TU NOMBRE COMPLETO
+Nombre completo: Darlem Jaramillo
 
 Carrera: Ingeniería en Tecnologías de la Información
 
